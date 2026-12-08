@@ -1,0 +1,74 @@
+[
+ {
+  "file": "anbima_ettj.csv",
+  "source": "anbima_ettj",
+  "url": "https://www.anbima.com.br/informacoes/est-termo/CZ-down.asp",
+  "requested_date": "2026-12-08",
+  "source_date": "2026-12-08",
+  "publication_date": null,
+  "retrieved_at": "2026-12-08T21:58:40+00:00",
+  "sha256": "f9f03a2c58fa380b8c9e4037bfe9ae71aaebc81559aa996ae58d64e6baea6dea",
+  "bytes": 2933,
+  "duplicate": false
+ },
+ {
+  "file": "bcb_sgs_12.json",
+  "source": "bcb_sgs_12",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?formato=json&dataInicial=01%2F01%2F2026&dataFinal=08%2F12%2F2026",
+  "requested_date": "2026-12-08",
+  "source_date": "2026-12-07",
+  "publication_date": null,
+  "retrieved_at": "2026-12-08T21:58:41+00:00",
+  "sha256": "4a9b920ec7b9aa0ed6f247fbfe25264be747b025ccf579f68be4344ae44b0839",
+  "bytes": 9513,
+  "duplicate": false
+ },
+ {
+  "file": "bcb_sgs_433.json",
+  "source": "bcb_sgs_433",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01%2F01%2F2025&dataFinal=31%2F12%2F2026",
+  "requested_date": "2026-12-08",
+  "source_date": "2026-10-01",
+  "publication_date": null,
+  "retrieved_at": "2026-12-08T21:58:41+00:00",
+  "sha256": "a72510989195867d1cd67db42c9b777cc892d8eadb3caa194ce44ffbe6119df7",
+  "bytes": 817,
+  "duplicate": false
+ },
+ {
+  "file": "bcb_sgs_4390.json",
+  "source": "bcb_sgs_4390",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4390/dados?formato=json&dataInicial=01%2F01%2F2025&dataFinal=31%2F12%2F2026",
+  "requested_date": "2026-12-08",
+  "source_date": "2026-12-01",
+  "publication_date": null,
+  "retrieved_at": "2026-12-08T21:58:41+00:00",
+  "sha256": "348c8c70c27b69573c08de3053de8ada3003193df1b1f73c9d9011e516296f23",
+  "bytes": 889,
+  "duplicate": false
+ },
+ {
+  "file": "bcb_sgs_7478.json",
+  "source": "bcb_sgs_7478",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=01%2F01%2F2025&dataFinal=31%2F12%2F2026",
+  "requested_date": "2026-12-08",
+  "source_date": "2026-11-01",
+  "publication_date": null,
+  "retrieved_at": "2026-12-08T21:58:42+00:00",
+  "sha256": "84781519791ed43b11fc9605011adafff2ce73f39bd0b81428966f48a3497df7",
+  "bytes": 854,
+  "duplicate": false
+ },
+ {
+  "file": "ibge_calendario.json",
+  "source": "ibge_calendario",
+  "url": "https://servicodados.ibge.gov.br/api/v3/calendario/?de=01-01-2025&ate=12-31-2027&qtd=1000",
+  "requested_date": "2026-12-08",
+  "source_date": null,
+  "publication_date": null,
+  "retrieved_at": "2026-12-08T21:58:44+00:00",
+  "sha256": "b01d7c046250ca8fd22b80476dd537f05082040f693069d0eefd23499422ae93",
+  "bytes": 679907,
+  "duplicate": false
+ }
+]
