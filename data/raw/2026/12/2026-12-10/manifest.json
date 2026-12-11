@@ -1,0 +1,62 @@
+[
+ {
+  "file": "anbima_ettj.csv",
+  "source": "anbima_ettj",
+  "url": "https://www.anbima.com.br/informacoes/est-termo/CZ-down.asp",
+  "requested_date": "2026-12-10",
+  "source_date": "2026-12-10",
+  "publication_date": null,
+  "retrieved_at": "2026-12-11T03:38:32+00:00",
+  "sha256": "0ffd59ef2e43496ced64f9a21348b5cca07a82c4a3c7a3e4eb57afaf24ce72b2",
+  "bytes": 2928,
+  "duplicate": false
+ },
+ {
+  "file": "bcb_sgs_12.json",
+  "source": "bcb_sgs_12",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.12/dados?formato=json&dataInicial=01%2F01%2F2026&dataFinal=10%2F12%2F2026",
+  "requested_date": "2026-12-10",
+  "source_date": "2026-12-09",
+  "publication_date": null,
+  "retrieved_at": "2026-12-11T03:38:33+00:00",
+  "sha256": "e491221f4989960140b269a06ab7599b69c85dced51a83b357fece08e4d1262c",
+  "bytes": 9595,
+  "duplicate": false
+ },
+ {
+  "file": "bcb_sgs_433.json",
+  "source": "bcb_sgs_433",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.433/dados?formato=json&dataInicial=01%2F01%2F2025&dataFinal=31%2F12%2F2026",
+  "requested_date": "2026-12-10",
+  "source_date": "2026-10-01",
+  "publication_date": null,
+  "retrieved_at": "2026-12-11T03:38:33+00:00",
+  "sha256": "a72510989195867d1cd67db42c9b777cc892d8eadb3caa194ce44ffbe6119df7",
+  "bytes": 817,
+  "duplicate": false
+ },
+ {
+  "file": "bcb_sgs_4390.json",
+  "source": "bcb_sgs_4390",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.4390/dados?formato=json&dataInicial=01%2F01%2F2025&dataFinal=31%2F12%2F2026",
+  "requested_date": "2026-12-10",
+  "source_date": "2026-12-01",
+  "publication_date": null,
+  "retrieved_at": "2026-12-11T03:38:34+00:00",
+  "sha256": "a420eaf3f5f83e0752ac6629c3af83f5659a8e2c71a3d1017429326d9befb6d5",
+  "bytes": 889,
+  "duplicate": false
+ },
+ {
+  "file": "bcb_sgs_7478.json",
+  "source": "bcb_sgs_7478",
+  "url": "https://api.bcb.gov.br/dados/serie/bcdata.sgs.7478/dados?formato=json&dataInicial=01%2F01%2F2025&dataFinal=31%2F12%2F2026",
+  "requested_date": "2026-12-10",
+  "source_date": "2026-11-01",
+  "publication_date": null,
+  "retrieved_at": "2026-12-11T03:38:34+00:00",
+  "sha256": "84781519791ed43b11fc9605011adafff2ce73f39bd0b81428966f48a3497df7",
+  "bytes": 854,
+  "duplicate": false
+ }
+]
